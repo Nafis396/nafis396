@@ -16,7 +16,6 @@ I'm Showaib — a CSE student at Dhaka International University, still early in 
 ## 🌐 Socials:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/showaib-abdullah-nafis-059627452/)
-[![Website](https://img.shields.io/badge/Website-nafis396.github.io-4285F4?logo=googlechrome&logoColor=white)](https://nafis396.github.io/)
 
 ## 💻 Tech Stack:
 

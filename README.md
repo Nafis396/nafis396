@@ -8,7 +8,7 @@ I'm Showaib — a CSE student at Dhaka International University, still early in 
 
 ## 🚀 Projects:
 
-**Friday** — my main project, in progress. My personal AI assistant, built in Python. It manages Telegram and WhatsApp, email, calendar, and Google Docs and Sheets, with voice in English, Japanese and Bangla. *Private — no public link*
+**Friday** — my main project, in progress. My personal AI assistant, built in Python. It manages Telegram and WhatsApp, email, calendar, and Google Docs and Sheets, with voice in English, Japanese and Bangla. 
 
 **Side projects** — small apps I build in my free time, when I need something in daily life. More ideas coming.
 - **AppLock** — password-protect any app on Windows 11. [Repository](https://github.com/Nafis396/AppLock) · [Download v1.0.0](https://github.com/Nafis396/AppLock/releases/tag/v1.0.0)

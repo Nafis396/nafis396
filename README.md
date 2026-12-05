@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Showaib 👋
 
-<!--
-**neon396/neon396** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student at Dhaka International University, Dhaka, Bangladesh.
+I build AI chatbots and business automations, and I'm learning cybersecurity alongside.
 
-Here are some ideas to get you started:
+## What I'm building
+- **Friday** — my personal AI assistant, built in Python. It manages Telegram and WhatsApp, email, calendar, and Google Docs and Sheets, with voice in English, Japanese, and Bangla.
+- **AppLock** — password-protect any app on Windows 11. [Download v1.0.0](https://github.com/neon396/AppLock/releases/tag/v1.0.0)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Learning now
+Python · n8n · AI automation · Google Cybersecurity (in progress)
+
+## Find me
+LinkedIn: https://www.linkedin.com/in/showaib-abdullah-nafis-059627452/
